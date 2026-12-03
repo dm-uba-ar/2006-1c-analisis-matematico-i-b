@@ -1,0 +1,32 @@
+.contentbold
+{ font-family: Arial;
+  font-weight: normal;
+  color: #000033;
+  font-size: 12px;
+  text-align: center;
+  border-width: 0pt;
+  width: 100%;
+}
+
+.fondoteo
+{ background-color: #8B8B83;
+color: #DDDDDD;
+}
+
+.fondoprac
+{ background-color: #CDCDC1;
+color: #6B6366;
+}
+
+.fondoteo2
+{ background-color: #CDC8B1;
+color: #6B6366;
+}
+
+.caption
+{ font-family: Times;
+  font-weight: bold;
+  color: #000000;
+  font-size: 16px;
+}
+ 
